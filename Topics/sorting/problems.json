@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T06:03:32.866Z",
+  "updatedAt": "2026-11-30T06:05:16.277Z",
   "problems": [
     {
       "frontendId": "1029",
@@ -24,6 +24,26 @@
           "path": "1029-two-city-scheduling/1029-two-city-scheduling.cpp",
           "sha": "8b0139bcae2b89415a8886b1a330829062074c97",
           "lastSyncedAt": "2026-11-30T06:03:32.866Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1710",
+      "title": "Maximum Units on a Truck",
+      "slug": "maximum-units-on-a-truck",
+      "problemName": "1710-maximum-units-on-a-truck",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-units-on-a-truck/",
+      "folderPath": "1710-maximum-units-on-a-truck/",
+      "readmePath": "1710-maximum-units-on-a-truck/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1710-maximum-units-on-a-truck.cpp",
+          "path": "1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck.cpp",
+          "sha": "021af8a36c37a92764659c70d612c213b55c0c32",
+          "lastSyncedAt": "2026-11-30T06:05:16.277Z"
         }
       ]
     }
