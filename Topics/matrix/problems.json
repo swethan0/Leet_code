@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-11-30T06:33:58.327Z",
+  "updatedAt": "2026-11-30T06:34:07.981Z",
   "problems": [
     {
       "frontendId": "240",
@@ -44,6 +44,26 @@
           "path": "1594-maximum-non-negative-product-in-a-matrix/1594-maximum-non-negative-product-in-a-matrix.cpp",
           "sha": "d1b0dd70cce81910beabb564bcaf8465850333c9",
           "lastSyncedAt": "2026-11-30T06:33:58.327Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1886",
+      "title": "Determine Whether Matrix Can Be Obtained By Rotation",
+      "slug": "determine-whether-matrix-can-be-obtained-by-rotation",
+      "problemName": "1886-determine-whether-matrix-can-be-obtained-by-rotation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/",
+      "folderPath": "1886-determine-whether-matrix-can-be-obtained-by-rotation/",
+      "readmePath": "1886-determine-whether-matrix-can-be-obtained-by-rotation/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1886-determine-whether-matrix-can-be-obtained-by-rotation.cpp",
+          "path": "1886-determine-whether-matrix-can-be-obtained-by-rotation/1886-determine-whether-matrix-can-be-obtained-by-rotation.cpp",
+          "sha": "edc411f1b0bdbc20cdceeedd6957884043c4ac97",
+          "lastSyncedAt": "2026-11-30T06:34:07.981Z"
         }
       ]
     },
