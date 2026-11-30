@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T06:05:16.277Z",
+  "updatedAt": "2026-11-30T06:05:46.965Z",
   "problems": [
     {
       "frontendId": "1029",
@@ -24,6 +24,26 @@
           "path": "1029-two-city-scheduling/1029-two-city-scheduling.cpp",
           "sha": "8b0139bcae2b89415a8886b1a330829062074c97",
           "lastSyncedAt": "2026-11-30T06:03:32.866Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1403",
+      "title": "Minimum Subsequence in Non-Increasing Order",
+      "slug": "minimum-subsequence-in-non-increasing-order",
+      "problemName": "1403-minimum-subsequence-in-non-increasing-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-subsequence-in-non-increasing-order/",
+      "folderPath": "1403-minimum-subsequence-in-non-increasing-order/",
+      "readmePath": "1403-minimum-subsequence-in-non-increasing-order/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1403-minimum-subsequence-in-non-increasing-order.cpp",
+          "path": "1403-minimum-subsequence-in-non-increasing-order/1403-minimum-subsequence-in-non-increasing-order.cpp",
+          "sha": "4d648dda8c4bc6bda31d74b87c52e4cc957bcfc5",
+          "lastSyncedAt": "2026-11-30T06:05:46.965Z"
         }
       ]
     },
