@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T06:31:42.780Z",
+  "updatedAt": "2026-11-30T06:33:02.121Z",
   "problems": [
     {
       "frontendId": "409",
@@ -164,6 +164,26 @@
           "path": "1974-minimum-time-to-type-word-using-special-typewriter/1974-minimum-time-to-type-word-using-special-typewriter.cpp",
           "sha": "8cee1a38bcb416531032ee26dc8935c368f1e5a3",
           "lastSyncedAt": "2026-11-30T06:26:56.527Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2840",
+      "title": "Check if Strings Can be Made Equal With Operations II",
+      "slug": "check-if-strings-can-be-made-equal-with-operations-ii",
+      "problemName": "2840-check-if-strings-can-be-made-equal-with-operations-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-strings-can-be-made-equal-with-operations-ii/",
+      "folderPath": "2840-check-if-strings-can-be-made-equal-with-operations-ii/",
+      "readmePath": "2840-check-if-strings-can-be-made-equal-with-operations-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2840-check-if-strings-can-be-made-equal-with-operations-ii.cpp",
+          "path": "2840-check-if-strings-can-be-made-equal-with-operations-ii/2840-check-if-strings-can-be-made-equal-with-operations-ii.cpp",
+          "sha": "28a3435056e103dcc63859202bc2fb57eaf627f8",
+          "lastSyncedAt": "2026-11-30T06:33:02.121Z"
         }
       ]
     }
