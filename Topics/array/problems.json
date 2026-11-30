@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T06:29:09.439Z",
+  "updatedAt": "2026-11-30T06:29:17.882Z",
   "problems": [
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "0561-array-partition/",
+      "readmePath": "0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0561-array-partition.cpp",
+          "path": "0561-array-partition/0561-array-partition.cpp",
+          "sha": "00606c8e7a0266b190d6cf4e35464644c1ca0eaa",
+          "lastSyncedAt": "2026-11-30T06:29:17.882Z"
+        }
+      ]
+    },
     {
       "frontendId": "605",
       "title": "Can Place Flowers",
