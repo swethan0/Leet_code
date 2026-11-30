@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prefix-sum",
+    "name": "Prefix Sum",
+    "tagId": "61068"
+  },
+  "updatedAt": "2026-11-30T06:33:33.837Z",
+  "problems": [
+    {
+      "frontendId": "3546",
+      "title": "Equal Sum Grid Partition I",
+      "slug": "equal-sum-grid-partition-i",
+      "problemName": "3546-equal-sum-grid-partition-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/equal-sum-grid-partition-i/",
+      "folderPath": "3546-equal-sum-grid-partition-i/",
+      "readmePath": "3546-equal-sum-grid-partition-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3546-equal-sum-grid-partition-i.cpp",
+          "path": "3546-equal-sum-grid-partition-i/3546-equal-sum-grid-partition-i.cpp",
+          "sha": "c99c298e469babc7fa2a7ec9d5d3d817fe493dbb",
+          "lastSyncedAt": "2026-11-30T06:33:33.837Z"
+        }
+      ]
+    }
+  ]
+}
