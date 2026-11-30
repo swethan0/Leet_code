@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T06:03:59.490Z",
+  "updatedAt": "2026-11-30T06:05:00.627Z",
   "problems": [
     {
       "frontendId": "1027",
@@ -44,6 +44,26 @@
           "path": "1029-two-city-scheduling/1029-two-city-scheduling.cpp",
           "sha": "8b0139bcae2b89415a8886b1a330829062074c97",
           "lastSyncedAt": "2026-11-30T06:03:32.866Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1827",
+      "title": "Minimum Operations to Make the Array Increasing",
+      "slug": "minimum-operations-to-make-the-array-increasing",
+      "problemName": "1827-minimum-operations-to-make-the-array-increasing",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/",
+      "folderPath": "1827-minimum-operations-to-make-the-array-increasing/",
+      "readmePath": "1827-minimum-operations-to-make-the-array-increasing/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1827-minimum-operations-to-make-the-array-increasing.cpp",
+          "path": "1827-minimum-operations-to-make-the-array-increasing/1827-minimum-operations-to-make-the-array-increasing.cpp",
+          "sha": "8f3e80f3181b4b97a485232429cc2f32b51e3096",
+          "lastSyncedAt": "2026-11-30T06:05:00.627Z"
         }
       ]
     }
