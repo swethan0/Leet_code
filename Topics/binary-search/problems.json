@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-search",
+    "name": "Binary Search",
+    "tagId": "11"
+  },
+  "updatedAt": "2026-11-30T06:03:59.490Z",
+  "problems": [
+    {
+      "frontendId": "1027",
+      "title": "Longest Arithmetic Subsequence",
+      "slug": "longest-arithmetic-subsequence",
+      "problemName": "1027-longest-arithmetic-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-arithmetic-subsequence/",
+      "folderPath": "1027-longest-arithmetic-subsequence/",
+      "readmePath": "1027-longest-arithmetic-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1027-longest-arithmetic-subsequence.cpp",
+          "path": "1027-longest-arithmetic-subsequence/1027-longest-arithmetic-subsequence.cpp",
+          "sha": "fda8f683bf0a161c2cc3a979030ae5b0bb53d19d",
+          "lastSyncedAt": "2026-11-30T06:03:59.490Z"
+        }
+      ]
+    }
+  ]
+}
