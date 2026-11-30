@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-11-30T06:30:47.998Z",
+  "updatedAt": "2026-11-30T06:33:19.648Z",
   "problems": [
     {
       "frontendId": "240",
@@ -24,6 +24,26 @@
           "path": "0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.cpp",
           "sha": "2e274978071baaeb07ddb9840dc9908d7c1e3ff4",
           "lastSyncedAt": "2026-11-30T06:30:47.998Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2946",
+      "title": "Matrix Similarity After Cyclic Shifts",
+      "slug": "matrix-similarity-after-cyclic-shifts",
+      "problemName": "2946-matrix-similarity-after-cyclic-shifts",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-similarity-after-cyclic-shifts/",
+      "folderPath": "2946-matrix-similarity-after-cyclic-shifts/",
+      "readmePath": "2946-matrix-similarity-after-cyclic-shifts/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2946-matrix-similarity-after-cyclic-shifts.cpp",
+          "path": "2946-matrix-similarity-after-cyclic-shifts/2946-matrix-similarity-after-cyclic-shifts.cpp",
+          "sha": "78b8b163bdb41523337710b1fa4f1c8e5befdbc8",
+          "lastSyncedAt": "2026-11-30T06:33:19.648Z"
         }
       ]
     }
