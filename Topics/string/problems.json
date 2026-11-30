@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T06:28:57.327Z",
+  "updatedAt": "2026-11-30T06:29:45.962Z",
   "problems": [
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "0409-longest-palindrome/",
+      "readmePath": "0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0409-longest-palindrome.cpp",
+          "path": "0409-longest-palindrome/0409-longest-palindrome.cpp",
+          "sha": "414e644f44617dbd82a466ca675f01e957b31da2",
+          "lastSyncedAt": "2026-11-30T06:29:45.962Z"
+        }
+      ]
+    },
     {
       "frontendId": "680",
       "title": "Valid Palindrome II",
