@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T06:10:34.134Z",
+  "updatedAt": "2026-11-30T06:18:26.693Z",
   "problems": [
     {
       "frontendId": "1005",
@@ -43,7 +43,7 @@
           "filename": "1029-two-city-scheduling.cpp",
           "path": "1029-two-city-scheduling/1029-two-city-scheduling.cpp",
           "sha": "8b0139bcae2b89415a8886b1a330829062074c97",
-          "lastSyncedAt": "2026-11-30T06:08:57.860Z"
+          "lastSyncedAt": "2026-11-30T06:18:26.693Z"
         }
       ]
     },
