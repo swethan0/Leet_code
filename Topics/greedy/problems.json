@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-30T06:05:26.861Z",
+  "updatedAt": "2026-11-30T06:05:38.971Z",
   "problems": [
     {
       "frontendId": "1029",
@@ -44,6 +44,26 @@
           "path": "1221-split-a-string-in-balanced-strings/1221-split-a-string-in-balanced-strings.cpp",
           "sha": "f4c93e69d2f8104932036490922e412290841dcb",
           "lastSyncedAt": "2026-11-30T06:05:26.861Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1323",
+      "title": "Maximum 69 Number",
+      "slug": "maximum-69-number",
+      "problemName": "1323-maximum-69-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-69-number/",
+      "folderPath": "1323-maximum-69-number/",
+      "readmePath": "1323-maximum-69-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1323-maximum-69-number.cpp",
+          "path": "1323-maximum-69-number/1323-maximum-69-number.cpp",
+          "sha": "c9cf7654f1c6da6d318f1348cf7a4771f01a2138",
+          "lastSyncedAt": "2026-11-30T06:05:38.971Z"
         }
       ]
     },
