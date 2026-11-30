@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sorting",
+    "name": "Sorting",
+    "tagId": "61049"
+  },
+  "updatedAt": "2026-11-30T06:03:32.866Z",
+  "problems": [
+    {
+      "frontendId": "1029",
+      "title": "Two City Scheduling",
+      "slug": "two-city-scheduling",
+      "problemName": "1029-two-city-scheduling",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-city-scheduling/",
+      "folderPath": "1029-two-city-scheduling/",
+      "readmePath": "1029-two-city-scheduling/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1029-two-city-scheduling.cpp",
+          "path": "1029-two-city-scheduling/1029-two-city-scheduling.cpp",
+          "sha": "8b0139bcae2b89415a8886b1a330829062074c97",
+          "lastSyncedAt": "2026-11-30T06:03:32.866Z"
+        }
+      ]
+    }
+  ]
+}
