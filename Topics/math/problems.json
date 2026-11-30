@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T06:04:50.879Z",
+  "updatedAt": "2026-11-30T06:05:38.971Z",
   "problems": [
     {
       "frontendId": "1025",
@@ -24,6 +24,26 @@
           "path": "1025-divisor-game/1025-divisor-game.cpp",
           "sha": "7cd28c2edd24c0d6ef0bbc68741ecbc47e0b0a24",
           "lastSyncedAt": "2026-11-30T06:04:18.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1323",
+      "title": "Maximum 69 Number",
+      "slug": "maximum-69-number",
+      "problemName": "1323-maximum-69-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-69-number/",
+      "folderPath": "1323-maximum-69-number/",
+      "readmePath": "1323-maximum-69-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1323-maximum-69-number.cpp",
+          "path": "1323-maximum-69-number/1323-maximum-69-number.cpp",
+          "sha": "c9cf7654f1c6da6d318f1348cf7a4771f01a2138",
+          "lastSyncedAt": "2026-11-30T06:05:38.971Z"
         }
       ]
     },
