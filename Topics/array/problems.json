@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T06:33:33.837Z",
+  "updatedAt": "2026-11-30T06:33:47.936Z",
   "problems": [
     {
       "frontendId": "53",
@@ -424,6 +424,26 @@
           "path": "1827-minimum-operations-to-make-the-array-increasing/1827-minimum-operations-to-make-the-array-increasing.cpp",
           "sha": "8f3e80f3181b4b97a485232429cc2f32b51e3096",
           "lastSyncedAt": "2026-11-30T06:27:11.562Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2906",
+      "title": "Construct Product Matrix",
+      "slug": "construct-product-matrix",
+      "problemName": "2906-construct-product-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-product-matrix/",
+      "folderPath": "2906-construct-product-matrix/",
+      "readmePath": "2906-construct-product-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2906-construct-product-matrix.cpp",
+          "path": "2906-construct-product-matrix/2906-construct-product-matrix.cpp",
+          "sha": "9f9958a5d5aa1fa47efdaa0cc20f17a7720ef046",
+          "lastSyncedAt": "2026-11-30T06:33:47.936Z"
         }
       ]
     },
