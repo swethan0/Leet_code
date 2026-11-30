@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T06:28:14.077Z",
+  "updatedAt": "2026-11-30T06:28:31.664Z",
   "problems": [
+    {
+      "frontendId": "942",
+      "title": "DI String Match",
+      "slug": "di-string-match",
+      "problemName": "0942-di-string-match",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/di-string-match/",
+      "folderPath": "0942-di-string-match/",
+      "readmePath": "0942-di-string-match/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0942-di-string-match.cpp",
+          "path": "0942-di-string-match/0942-di-string-match.cpp",
+          "sha": "25152a7dc4255d5b8e65393dc8351be5abdd8526",
+          "lastSyncedAt": "2026-11-30T06:28:31.664Z"
+        }
+      ]
+    },
     {
       "frontendId": "976",
       "title": "Largest Perimeter Triangle",
