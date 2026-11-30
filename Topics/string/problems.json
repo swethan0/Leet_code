@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T06:34:29.603Z",
+  "updatedAt": "2026-11-30T06:35:03.199Z",
   "problems": [
+    {
+      "frontendId": "58",
+      "title": "Length of Last Word",
+      "slug": "length-of-last-word",
+      "problemName": "0058-length-of-last-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/length-of-last-word/",
+      "folderPath": "0058-length-of-last-word/",
+      "readmePath": "0058-length-of-last-word/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0058-length-of-last-word.cpp",
+          "path": "0058-length-of-last-word/0058-length-of-last-word.cpp",
+          "sha": "cc29f1c8917f1cb692e0c1c8a0b7620164bb6a4a",
+          "lastSyncedAt": "2026-11-30T06:35:03.199Z"
+        }
+      ]
+    },
     {
       "frontendId": "409",
       "title": "Longest Palindrome",
