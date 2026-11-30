@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-11-30T06:33:47.936Z",
+  "updatedAt": "2026-11-30T06:33:58.327Z",
   "problems": [
     {
       "frontendId": "240",
@@ -24,6 +24,26 @@
           "path": "0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.cpp",
           "sha": "2e274978071baaeb07ddb9840dc9908d7c1e3ff4",
           "lastSyncedAt": "2026-11-30T06:30:47.998Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1594",
+      "title": "Maximum Non Negative Product in a Matrix",
+      "slug": "maximum-non-negative-product-in-a-matrix",
+      "problemName": "1594-maximum-non-negative-product-in-a-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-non-negative-product-in-a-matrix/",
+      "folderPath": "1594-maximum-non-negative-product-in-a-matrix/",
+      "readmePath": "1594-maximum-non-negative-product-in-a-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1594-maximum-non-negative-product-in-a-matrix.cpp",
+          "path": "1594-maximum-non-negative-product-in-a-matrix/1594-maximum-non-negative-product-in-a-matrix.cpp",
+          "sha": "d1b0dd70cce81910beabb564bcaf8465850333c9",
+          "lastSyncedAt": "2026-11-30T06:33:58.327Z"
         }
       ]
     },
