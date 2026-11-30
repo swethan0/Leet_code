@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T06:19:44.558Z",
+  "updatedAt": "2026-11-30T06:21:20.389Z",
   "problems": [
     {
       "frontendId": "1005",
@@ -83,7 +83,7 @@
           "filename": "1029-two-city-scheduling.cpp",
           "path": "1029-two-city-scheduling/1029-two-city-scheduling.cpp",
           "sha": "8b0139bcae2b89415a8886b1a330829062074c97",
-          "lastSyncedAt": "2026-11-30T06:18:26.693Z"
+          "lastSyncedAt": "2026-11-30T06:21:20.389Z"
         }
       ]
     },
