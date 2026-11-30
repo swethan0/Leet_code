@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T06:04:50.879Z",
+  "updatedAt": "2026-11-30T06:05:09.121Z",
   "problems": [
+    {
+      "frontendId": "1736",
+      "title": "Latest Time by Replacing Hidden Digits",
+      "slug": "latest-time-by-replacing-hidden-digits",
+      "problemName": "1736-latest-time-by-replacing-hidden-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/latest-time-by-replacing-hidden-digits/",
+      "folderPath": "1736-latest-time-by-replacing-hidden-digits/",
+      "readmePath": "1736-latest-time-by-replacing-hidden-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1736-latest-time-by-replacing-hidden-digits.cpp",
+          "path": "1736-latest-time-by-replacing-hidden-digits/1736-latest-time-by-replacing-hidden-digits.cpp",
+          "sha": "66bac0b3bc8127f4d1e9fba0d5a881dec723615f",
+          "lastSyncedAt": "2026-11-30T06:05:09.121Z"
+        }
+      ]
+    },
     {
       "frontendId": "1903",
       "title": "Largest Odd Number in String",
