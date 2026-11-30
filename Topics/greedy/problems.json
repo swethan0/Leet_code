@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-30T06:28:31.664Z",
+  "updatedAt": "2026-11-30T06:28:45.465Z",
   "problems": [
+    {
+      "frontendId": "860",
+      "title": "Lemonade Change",
+      "slug": "lemonade-change",
+      "problemName": "0860-lemonade-change",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lemonade-change/",
+      "folderPath": "0860-lemonade-change/",
+      "readmePath": "0860-lemonade-change/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0860-lemonade-change.cpp",
+          "path": "0860-lemonade-change/0860-lemonade-change.cpp",
+          "sha": "4da2faac17704f8f97571a3af749e0afc7c34d72",
+          "lastSyncedAt": "2026-11-30T06:28:45.465Z"
+        }
+      ]
+    },
     {
       "frontendId": "942",
       "title": "DI String Match",
